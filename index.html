@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Daydim · A nature scene, designed for slowing down</title>
+  <meta name="description" content="A nature scene, designed for slowing down. Settle your thoughts, relax, or ease into sleep.">
+  <meta name="theme-color" content="#8f95d6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daydim">
+  <meta property="og:description" content="A nature scene, designed for slowing down. Settle your thoughts, relax, or ease into sleep.">
+  <meta property="og:image" content="https://daydim.app/img/share.jpg">
+  <meta property="og:url" content="https://daydim.app/">
+  <link rel="canonical" href="https://daydim.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="hero">
+  <picture class="hero-art">
+    <source media="(max-aspect-ratio: 4/5)" srcset="img/hero-tall-720.webp 720w, img/hero-tall-1080.webp 1080w" sizes="100vw">
+    <img src="img/hero-1600.webp" srcset="img/hero-1600.webp 1600w, img/hero-2560.webp 2560w, img/hero-3840.webp 3840w" sizes="100vw"
+         alt="A cabin with lit windows among trees at sunset, hills behind, a still pond mirroring the sky in front"
+         fetchpriority="high">
+  </picture>
+  <nav class="top" aria-label="Daydim">
+    <span class="name">Daydim</span>
+    <span class="pill pill-line" aria-disabled="true">Coming soon</span>
+  </nav>
+  <div class="hero-copy">
+    <h1>A nature scene, designed for slowing&nbsp;down.</h1>
+    <p class="lead">Settle your thoughts, relax, or ease into sleep.</p>
+    <span class="button" aria-disabled="true">Coming soon</span>
+  </div>
+</header>
+
+<main>
+
+  <section class="help">
+    <h2>Somewhere calm to go, day or night.</h2>
+    <div class="two">
+      <article>
+        <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4.5a7.5 7.5 0 1 0 3.5 12.8A6 6 0 0 1 16 4.5z"/></svg>
+        <h3>At night</h3>
+        <p>A soothing scene holds your attention just enough for racing thoughts to fade, so sleep can come naturally.</p>
+      </article>
+      <article>
+        <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></svg>
+        <h3>During the day</h3>
+        <p>Get in-the-moment relief for stress and anxiety. Step away from the noise and come back refreshed.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="breath">
+    <div class="split">
+      <div class="words">
+        <h2>Connect with your breath</h2>
+        <p>Ease into longer breaths to soften anxiety, release tension, and sharpen focus.</p>
+      </div>
+      <figure class="card breath-card">
+        <img src="img/fox-1000.webp" srcset="img/fox-1000.webp 1000w, img/fox-1600.webp 1600w"
+             sizes="(min-width: 900px) 560px, 100vw" alt="A fox curled up asleep in the grass by an old stone wall, with a soft glowing circle that grows and shrinks at the pace of a slow breath" loading="lazy">
+        <span class="disc" aria-hidden="true"></span>
+      </figure>
+    </div>
+  </section>
+
+  <section class="slow">
+    <h2>Slow down with Daydim.</h2>
+    <p class="lead">As evening turns to night, everything grows darker, slower and quieter. Your body and mind can follow at their own pace.</p>
+    <div class="day">
+      <input type="radio" name="daypart" id="dp-afternoon" class="quiet">
+      <input type="radio" name="daypart" id="dp-sunset" class="quiet">
+      <input type="radio" name="daypart" id="dp-twilight" class="quiet">
+      <input type="radio" name="daypart" id="dp-night" class="quiet">
+      <figure class="card fade" aria-label="The same view in the afternoon, at sunset, at twilight and at night">
+      <img src="img/time-afternoon-1200.webp" srcset="img/time-afternoon-1200.webp 1200w, img/time-afternoon-1920.webp 1920w" sizes="(min-width: 1100px) 1040px, 100vw" alt="The cabin and pond in the afternoon" loading="lazy">
+      <img src="img/time-sunset-1200.webp" srcset="img/time-sunset-1200.webp 1200w, img/time-sunset-1920.webp 1920w" sizes="(min-width: 1100px) 1040px, 100vw" alt="The same view at sunset" loading="lazy">
+      <img src="img/time-twilight-1200.webp" srcset="img/time-twilight-1200.webp 1200w, img/time-twilight-1920.webp 1920w" sizes="(min-width: 1100px) 1040px, 100vw" alt="The same view at twilight, lanterns lit" loading="lazy">
+      <img src="img/time-night-1200.webp" srcset="img/time-night-1200.webp 1200w, img/time-night-1920.webp 1920w" sizes="(min-width: 1100px) 1040px, 100vw" alt="The same view at night under a crescent moon" loading="lazy">
+      </figure>
+      <div class="times" role="group" aria-label="Time of day">
+        <label for="dp-afternoon">Afternoon</label><label for="dp-sunset">Sunset</label><label for="dp-twilight">Twilight</label><label for="dp-night">Night</label>
+      </div>
+    </div>
+  </section>
+
+  <section class="own">
+    <div class="split">
+      <figure class="card">
+        <img src="img/well-1000.webp" srcset="img/well-1000.webp 1000w, img/well-1600.webp 1600w"
+             sizes="(min-width: 900px) 560px, 100vw" alt="An old well in a meadow at sunset, a gap in the stone wall behind it and a deer grazing nearby" loading="lazy">
+      </figure>
+      <div class="words">
+        <h2>A place of your own.</h2>
+        <p>No account, no feed, no notifications, nobody else there. A little solitude, whenever you need it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <p class="eyebrow">Why it works</p>
+    <h2>Built on how the mind settles</h2>
+    <p class="lead">Grounded in science-based relaxation techniques</p>
+    <div class="three">
+      <article>
+        <h3>Nature holds our attention gently.</h3>
+        <p>The soft fascination of drifting clouds or wind through the trees holds our attention without draining it, which gives a tired mind room to recover.</p>
+      </article>
+      <article>
+        <h3>Calm and engaged at the same time.</h3>
+        <p>Images of nature hold our visual interest while making us feel restored.</p>
+      </article>
+      <article>
+        <h3>Less room for worry.</h3>
+        <p>A relaxing scene leaves less room for worry and helps with falling asleep with less distressing thoughts beforehand.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Questions</h2>
+    <div class="qa">
+      <details>
+        <summary>Will it help me sleep?</summary>
+        <p>It’s designed to help you sleep and feel restored. Daydim gives a busy mind somewhere calm to go, and as the world winds down into night, you wind down with it.</p>
+      </details>
+      <details>
+        <summary>Can I use it during the day?</summary>
+        <p>Yes. Open it whenever you need a break: in the afternoon, at lunch, after a hard conversation. A few quiet minutes go a long way.</p>
+      </details>
+      <details>
+        <summary>Isn’t my phone the reason I can’t sleep?</summary>
+        <p>Your feed keeps you switched on, with endless posts, news and alerts competing for attention. Daydim is the opposite: slow, soft, growing dimmer as the evening goes on, with nothing asking anything of you.</p>
+      </details>
+      <details>
+        <summary>Is it a game?</summary>
+        <p>No. There’s nothing to win, lose or keep up with. It’s a calm place to be, for as long as you like.</p>
+      </details>
+      <details>
+        <summary>How long should I use it?</summary>
+        <p>As long as you like. Five minutes in the afternoon or an hour at bedtime. Every moment is a fine place to stop.</p>
+      </details>
+      <details>
+        <summary>Do I need headphones?</summary>
+        <p>No, but they help. Wind in the trees, rustling leaves and distant birds make it easier to step away. Or turn the sound off; it’s calm either way.</p>
+      </details>
+      <details>
+        <summary>Does it work offline?</summary>
+        <p>Yes. Daydim works with or without a connection.</p>
+      </details>
+      <details>
+        <summary>Do I need an account? Are there ads or a subscription?</summary>
+        <p>No account, no ads, no subscriptions.</p>
+      </details>
+      <details>
+        <summary>Is it free?</summary>
+        <p>Yes. Download Daydim free and enjoy it for as long as you like.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="closing">
+    <picture class="closing-art">
+      <img src="img/night-1600.webp" srcset="img/night-1600.webp 1600w, img/night-2560.webp 2560w" sizes="100vw"
+           alt="The cabin and pond at night under a crescent moon and stars" loading="lazy">
+    </picture>
+    <div class="closing-copy">
+      <h2>Whenever you need a quiet place, it’s&nbsp;here.</h2>
+      <span class="button button-light" aria-disabled="true">Coming soon</span>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span class="name">Daydim</span>
+  <!-- The privacy, support and terms pages go here once they exist:
+  <nav aria-label="About">
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+  -->
+  <small>© 2026 Daydim</small>
+</footer>
+
+</body>
+</html>
