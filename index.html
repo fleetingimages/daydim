@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Daydim · A nature scene, designed for slowing down</title>
+  <title>Daydim: a calming nature scene to relax and sleep</title>
   <meta name="description" content="A nature scene, designed for slowing down. Settle your thoughts, relax, or ease into sleep.">
   <meta name="theme-color" content="#8f95d6">
   <meta property="og:type" content="website">
@@ -17,6 +17,25 @@
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
+  <script src="js/stats.js" defer></script>
+  <!-- What search engines read about the app (schema.org). The store links join it at launch. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Daydim",
+    "description": "A nature scene, designed for slowing down. Settle your thoughts, relax, or ease into sleep.",
+    "url": "https://daydim.app/",
+    "image": "https://daydim.app/img/share.jpg",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "iOS, Android",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
 </head>
 <body>
 
@@ -39,12 +58,12 @@
   </video>
   <nav class="top" aria-label="Daydim">
     <span class="name">Daydim</span>
-    <span class="pill pill-line" aria-disabled="true">Coming soon</span>
+    <span class="pill pill-line" aria-disabled="true" data-track="get_app_clicked" data-place="top">Coming soon</span>
   </nav>
   <div class="hero-copy">
     <h1>A nature scene, designed for slowing&nbsp;down.</h1>
     <p class="lead">Settle your thoughts, relax, or ease into sleep.</p>
-    <span class="button" aria-disabled="true">Coming soon</span>
+    <span class="button" aria-disabled="true" data-track="get_app_clicked" data-place="hero">Coming soon</span>
   </div>
 </header>
 
@@ -184,7 +203,7 @@
     </video>
     <div class="closing-copy">
       <h2>Whenever you need a quiet place, it’s&nbsp;here.</h2>
-      <span class="button button-light" aria-disabled="true">Coming soon</span>
+      <span class="button button-light" aria-disabled="true" data-track="get_app_clicked" data-place="closing">Coming soon</span>
     </div>
   </section>
 
