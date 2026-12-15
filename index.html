@@ -23,10 +23,20 @@
 <header class="hero">
   <picture class="hero-art">
     <source media="(max-aspect-ratio: 4/5)" srcset="img/hero-tall-720.webp 720w, img/hero-tall-1080.webp 1080w" sizes="100vw">
-    <img src="img/hero-1600.webp" srcset="img/hero-1600.webp 1600w, img/hero-2560.webp 2560w, img/hero-3840.webp 3840w" sizes="100vw"
-         alt="A cabin with lit windows among trees at sunset, hills behind, a still pond mirroring the sky in front"
+    <img src="img/hero-1600.webp" srcset="img/hero-1600.webp 1600w, img/hero-2560.webp 2560w" sizes="100vw"
+         alt="A fox resting in the grass at sunset, a duck on a pond mirroring the sky, and a cabin with lit windows among the trees beyond"
          fetchpriority="high">
   </picture>
+  <!-- The same view moving: the duck swims a lap of the pond, the fox looks round, a butterfly
+       flits, a breeze passes through. It loads only on wide screens, for those who haven't asked
+       their device for less motion; until it plays, and for everyone else, the still picture
+       underneath shows. AV1 (about half the size) where the browser
+       plays it, H.264 elsewhere; the browser takes the first source that fits its screen and plays. -->
+  <video class="hero-motion" autoplay muted loop playsinline aria-hidden="true">
+    <source media="(prefers-reduced-motion: no-preference) and (min-aspect-ratio: 4/5) and (min-width: 1700px), (prefers-reduced-motion: no-preference) and (min-aspect-ratio: 4/5) and (min-width: 1100px) and (min-resolution: 1.5dppx)" src="img/hero-2560-av1.mp4" type="video/mp4; codecs=av01.0.12M.08">
+    <source media="(prefers-reduced-motion: no-preference) and (min-aspect-ratio: 4/5)" src="img/hero-1920-av1.mp4" type="video/mp4; codecs=av01.0.08M.08">
+    <source media="(prefers-reduced-motion: no-preference) and (min-aspect-ratio: 4/5)" src="img/hero-1920.mp4" type="video/mp4">
+  </video>
   <nav class="top" aria-label="Daydim">
     <span class="name">Daydim</span>
     <span class="pill pill-line" aria-disabled="true">Coming soon</span>
@@ -41,7 +51,7 @@
 <main>
 
   <section class="help">
-    <h2>Somewhere calm to go, day or night.</h2>
+    <h2>Somewhere calm to go, sun up or sun down.</h2>
     <div class="two">
       <article>
         <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4.5a7.5 7.5 0 1 0 3.5 12.8A6 6 0 0 1 16 4.5z"/></svg>
@@ -98,7 +108,7 @@
       </figure>
       <div class="words">
         <h2>A place of your own.</h2>
-        <p>No account, no feed, no notifications, nobody else there. A little solitude, whenever you need it.</p>
+        <p>Nothing to sign up for, nothing to keep up with. Just a quiet place that’s yours, whenever you need it.</p>
       </div>
     </div>
   </section>
@@ -143,10 +153,6 @@
         <p>No. There’s nothing to win, lose or keep up with. It’s a calm place to be, for as long as you like.</p>
       </details>
       <details>
-        <summary>How long should I use it?</summary>
-        <p>As long as you like. Five minutes in the afternoon or an hour at bedtime. Every moment is a fine place to stop.</p>
-      </details>
-      <details>
         <summary>Do I need headphones?</summary>
         <p>No, but they help. Wind in the trees, rustling leaves and distant birds make it easier to step away. Or turn the sound off; it’s calm either way.</p>
       </details>
@@ -160,7 +166,7 @@
       </details>
       <details>
         <summary>Is it free?</summary>
-        <p>Yes. Download Daydim free and enjoy it for as long as you like.</p>
+        <p>Yes. Download Daydim free. No subscription.</p>
       </details>
     </div>
   </section>
@@ -168,8 +174,14 @@
   <section class="closing">
     <picture class="closing-art">
       <img src="img/night-1600.webp" srcset="img/night-1600.webp 1600w, img/night-2560.webp 2560w" sizes="100vw"
-           alt="The cabin and pond at night under a crescent moon and stars" loading="lazy">
+           alt="The cabin and pond at night under a crescent moon and stars, fireflies glowing over the meadow" loading="lazy">
     </picture>
+    <!-- The same view moving: fireflies drift and glow over the meadow. Wide screens only, as the hero. -->
+    <video class="closing-motion" autoplay muted loop playsinline aria-hidden="true">
+      <source media="(prefers-reduced-motion: no-preference) and (min-aspect-ratio: 4/5) and (min-width: 1700px), (prefers-reduced-motion: no-preference) and (min-aspect-ratio: 4/5) and (min-width: 1100px) and (min-resolution: 1.5dppx)" src="img/night-2560-av1.mp4" type="video/mp4; codecs=av01.0.12M.08">
+      <source media="(prefers-reduced-motion: no-preference) and (min-aspect-ratio: 4/5)" src="img/night-1920-av1.mp4" type="video/mp4; codecs=av01.0.08M.08">
+      <source media="(prefers-reduced-motion: no-preference) and (min-aspect-ratio: 4/5)" src="img/night-1920.mp4" type="video/mp4">
+    </video>
     <div class="closing-copy">
       <h2>Whenever you need a quiet place, it’s&nbsp;here.</h2>
       <span class="button button-light" aria-disabled="true">Coming soon</span>
@@ -180,13 +192,10 @@
 
 <footer>
   <span class="name">Daydim</span>
-  <!-- The privacy, support and terms pages go here once they exist:
   <nav aria-label="About">
     <a href="privacy.html">Privacy</a>
     <a href="support.html">Support</a>
-    <a href="terms.html">Terms</a>
   </nav>
-  -->
   <small>© 2026 Daydim</small>
 </footer>
 

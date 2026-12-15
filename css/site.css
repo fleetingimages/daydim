@@ -86,13 +86,17 @@ figure { margin: 0; }
   overflow: hidden;
   background: #9aa0dc;
 }
-.hero-art img {
+.hero-art img, .hero-motion {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: 50% 100%;
+}
+/* The moving hero and closing are wide only; phones and devices asking for less motion keep the stills. */
+@media (max-aspect-ratio: 4/5), (prefers-reduced-motion: reduce) {
+  .hero-motion, .closing-motion { display: none; }
 }
 .top {
   position: absolute;
@@ -323,7 +327,7 @@ main section > .lead { max-width: 34em; margin: 1.1rem auto 0; }
   padding: 0 !important;
   background: #121939;
 }
-.closing-art img {
+.closing-art img, .closing-motion {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -395,3 +399,19 @@ footer small { font-size: 0.85rem; }
   .times label:nth-child(2) { background: var(--navy); color: var(--cream); }
   .qa summary::after { transition: none; }
 }
+
+/* Text pages (privacy, support): the name at the top, then the words in one readable column. */
+.doc-top { padding: 28px var(--edge); }
+.doc-top .name { font-family: var(--serif); font-size: 1.5rem; color: var(--navy); text-decoration: none; }
+.doc { max-width: 40rem; margin: 0 auto; padding: 24px 24px 110px; }
+.doc h1 { margin: 0; }
+.doc .updated { margin-top: 0.6rem; color: var(--ink); font-size: 0.95rem; }
+.doc h2 { margin: 2.6rem 0 0.6rem; font-size: 1.5rem; line-height: 1.25; }
+.doc p + p, .doc ul + p, .doc .updated + p { margin-top: 1rem; }
+.doc .updated + p, .doc .intro { margin-top: 2rem; }
+.doc h3 { margin: 1.8rem 0 0.4rem; font-size: 1.2rem; }
+.doc h2 + h3 { margin-top: 1rem; }
+.doc ul { margin: 0.8rem 0 0; padding-left: 1.2rem; }
+.doc li + li { margin-top: 0.5rem; }
+.doc a { color: var(--periwinkle); text-underline-offset: 3px; }
+footer a.name { text-decoration: none; }
