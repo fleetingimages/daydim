@@ -3,9 +3,10 @@
 // storage), so each page view stands alone and the site needs no cookie banner. PostHog works out the
 // visitor's country from the IP address and does not keep the address. Recorded: page views (with
 // the referring site and any campaign tag), how far down the page a visitor scrolled (sent as they
-// leave), and clicks on the buttons marked data-track (the store buttons). No session recording, no
-// surveys, no automatic click capture. Visits from anywhere but daydim.app (a copy opened on the PC)
-// are marked test, which the PostHog project's test filter leaves out, as it does the app's test runs.
+// leave), and clicks on the links marked data-track (the store badges and the "Get the app" pill).
+// No session recording, no surveys or chat, no automatic click capture. Visits from anywhere but
+// daydim.app (a copy opened on the PC) are marked test, which the PostHog project's test filter
+// leaves out, as it does the app's test runs.
 
 // PostHog's loader, as its documentation gives it (posthog.com/docs/libraries/js): it queues calls
 // until the library itself has loaded.
@@ -20,18 +21,20 @@ posthog.init("phc_DjSEi98xyYKHERFzCZyXHqdzjh6ZrK78K3wkQ3ibj7n5", {
 	capture_pageleave: true,
 	disable_session_recording: true,
 	disable_surveys: true,
+	disable_conversations: true,
 });
 // Every event says it came from the website, so the app's charts and the site's stay apart.
 posthog.register(location.hostname === "daydim.app" ? { site: "website" } : { site: "website", test: true });
 
-// A click on a marked button: data-track names the event, data-place says which button (top, hero,
-// closing) and data-store which store, "coming_soon" until the buttons link to the stores.
+// A click on a marked link: data-track names the event, data-place says which one (top, hero,
+// closing) and data-store which store (app_store, google_play, or both for the pill on a computer,
+// which goes down to the closing section's badges).
 document.addEventListener("click", function (event) {
-	var button = event.target.closest && event.target.closest("[data-track]");
-	if (button) {
-		posthog.capture(button.getAttribute("data-track"), {
-			place: button.getAttribute("data-place"),
-			store: button.getAttribute("data-store") || "coming_soon",
-		});
+	var link = event.target.closest && event.target.closest("[data-track]");
+	if (link) {
+		posthog.capture(link.getAttribute("data-track"), {
+			place: link.getAttribute("data-place"),
+			store: link.getAttribute("data-store"),
+		});  // queued, and sent as the page unloads if a store's page replaces it first
 	}
 });

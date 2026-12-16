@@ -54,27 +54,30 @@ p { margin: 0; }
 img { display: block; max-width: 100%; }
 figure { margin: 0; }
 
-/* The name and the "Coming soon" buttons: nothing to download yet, so they don't act as links. */
+/* The name, and the "Get the app" pill at the top. */
 .name { font-weight: 650; font-size: 1.7rem; line-height: 1; }
 
-.pill, .button {
+.pill {
   display: inline-block;
+  padding: 0.72em 1.3em;
   font: 500 0.95rem/1 var(--sans);
   letter-spacing: 0.01em;
   border-radius: 999px;
-  cursor: default;
-  user-select: none;
+  color: inherit;
+  text-decoration: none;
 }
-.pill { padding: 0.72em 1.3em; }
 .pill-line { border: 1.5px solid currentColor; }
-.button {
+
+/* The stores' own badges, as Apple and Google supply them (unaltered, the App Store first, the same
+   height, a quarter of their height clear round them). */
+.badges {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 1.9rem;
-  padding: 1.05em 2.1em;
-  background: var(--navy);
-  color: var(--cream);
-  box-shadow: 0 10px 26px -12px rgba(30, 42, 87, 0.6);
 }
-.button-light { background: var(--cream); color: var(--navy); box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5); }
+.badges img { height: 48px; width: auto; }
 
 /* Hero: the scene fills the first screen, the words sit in its open sky. */
 .hero {
@@ -121,6 +124,18 @@ main section { padding: clamp(80px, 10vw, 140px) 24px; text-align: center; }
 main section > .lead { max-width: 34em; margin: 1.1rem auto 0; }
 
 .help { background: linear-gradient(#f4f1f8, #edebf7); }
+/* What Daydim is, in a few plain sentences, before the sections; it runs straight into the next one. */
+main section.intro { padding-bottom: 0; background: #f4f1f8; }
+.intro p {
+  max-width: 31em;
+  margin: 0 auto;
+  font-family: var(--serif);
+  font-variation-settings: "SOFT" 50, "WONK" 0;
+  font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.55rem);
+  line-height: 1.5;
+  color: var(--ink);
+  text-wrap: pretty;
+}
 .two {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

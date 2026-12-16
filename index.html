@@ -12,13 +12,15 @@
   <meta property="og:image" content="https://daydim.app/img/share.jpg">
   <meta property="og:url" content="https://daydim.app/">
   <link rel="canonical" href="https://daydim.app/">
+  <meta name="apple-itunes-app" content="app-id=6847673826">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script src="js/stats.js" defer></script>
-  <!-- What search engines read about the app (schema.org). The store links join it at launch. -->
+  <script src="js/get-app.js" defer></script>
+  <!-- What search engines read about the app (schema.org). -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -29,6 +31,8 @@
     "image": "https://daydim.app/img/share.jpg",
     "applicationCategory": "HealthApplication",
     "operatingSystem": "iOS, Android",
+    "installUrl": ["https://apps.apple.com/us/app/daydim/id6847673826", "https://play.google.com/store/apps/details?id=com.lee3.daydim"],
+    "sameAs": ["https://apps.apple.com/us/app/daydim/id6847673826", "https://play.google.com/store/apps/details?id=com.lee3.daydim"],
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -58,16 +62,23 @@
   </video>
   <nav class="top" aria-label="Daydim">
     <span class="name">Daydim</span>
-    <span class="pill pill-line" aria-disabled="true" data-track="get_app_clicked" data-place="top">Coming soon</span>
+    <a class="pill pill-line get-app" href="#get" data-track="get_app_clicked" data-place="top" data-store="both">Get the app</a>
   </nav>
   <div class="hero-copy">
     <h1>A nature scene, designed for slowing&nbsp;down.</h1>
     <p class="lead">Settle your thoughts, relax, or ease into sleep.</p>
-    <span class="button" aria-disabled="true" data-track="get_app_clicked" data-place="hero">Coming soon</span>
+    <div class="badges">
+        <a href="https://apps.apple.com/us/app/daydim/id6847673826" data-track="get_app_clicked" data-place="hero" data-store="app_store"><img src="img/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.lee3.daydim&amp;referrer=utm_source%3Ddaydim.app%26utm_medium%3Dwebsite" data-track="get_app_clicked" data-place="hero" data-store="google_play"><img src="img/badge-google-play.png" alt="Get it on Google Play" width="134" height="40"></a>
+      </div>
   </div>
 </header>
 
 <main>
+
+  <section class="intro">
+    <p>Daydim is a peaceful nature scene on your phone or tablet that you can step into anytime. Wander around freely, or sit back and drift.</p>
+  </section>
 
   <section class="help">
     <h2>Somewhere calm to go, sun up or sun down.</h2>
@@ -190,7 +201,7 @@
     </div>
   </section>
 
-  <section class="closing">
+  <section class="closing" id="get">
     <picture class="closing-art">
       <img src="img/night-1600.webp" srcset="img/night-1600.webp 1600w, img/night-2560.webp 2560w" sizes="100vw"
            alt="The cabin and pond at night under a crescent moon and stars, fireflies glowing over the meadow" loading="lazy">
@@ -203,7 +214,10 @@
     </video>
     <div class="closing-copy">
       <h2>Whenever you need a quiet place, it’s&nbsp;here.</h2>
-      <span class="button button-light" aria-disabled="true" data-track="get_app_clicked" data-place="closing">Coming soon</span>
+      <div class="badges">
+        <a href="https://apps.apple.com/us/app/daydim/id6847673826" data-track="get_app_clicked" data-place="closing" data-store="app_store"><img src="img/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.lee3.daydim&amp;referrer=utm_source%3Ddaydim.app%26utm_medium%3Dwebsite" data-track="get_app_clicked" data-place="closing" data-store="google_play"><img src="img/badge-google-play.png" alt="Get it on Google Play" width="134" height="40"></a>
+      </div>
     </div>
   </section>
 
